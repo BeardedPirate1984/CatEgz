@@ -61,13 +61,13 @@
         android:layout_margin="5dp"/>
 
     <EditText
-        android:id="@+id/editTextText"
+        android:id="@+id/editTextNumber"
         android:layout_width="50dp"
         android:layout_gravity="right"
         android:layout_height="48dp"
         android:ems="10"
         android:inputType="number"
-        android:text="" />
+        android:hint="nr" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -86,7 +86,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="left"
-            android:text="" />
+            />
 
     </LinearLayout>
 
